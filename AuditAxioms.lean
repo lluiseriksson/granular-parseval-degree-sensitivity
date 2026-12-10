@@ -1,0 +1,20 @@
+import GranularParseval
+
+#print axioms GranularParseval.list_sum_sq_ge_psi
+#print axioms GranularParseval.parseval_bool
+#print axioms GranularParseval.granular_2d_fourier
+#print axioms GranularParseval.granular_parseval_cube
+#print axioms GranularParseval.granular_parseval_linear_cube
+#print axioms GranularParseval.granular_parseval_tangent_cube
+#print axioms GranularParseval.fourier_level_sum_eq
+#print axioms GranularParseval.hamming_layer_count_eq
+#print axioms GranularParseval.lagrange_farkas_contradiction
+#print axioms GranularParseval.bs_deg4_le_9
+#print axioms GranularParseval.bs_deg5_le_14
+#print axioms GranularParseval.bs_deg6_le_20
+#print axioms GranularParseval.bs_deg18_le_162
+#print axioms GranularParseval.bs_deg19_le_180
+#print axioms GranularParseval.bs_deg20_le_198
+#print axioms GranularParseval.bs_deg24_le_283
+#print axioms GranularParseval.nae3_exact_zero_margin
+#print axioms GranularParseval.kushilevitz_exact_zero_margin
